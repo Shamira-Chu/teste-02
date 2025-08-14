@@ -1,5 +1,2 @@
 # teste-02
-
-outra alteraçao
-outro commit
-
+teste de descriçao e commit
